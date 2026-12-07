@@ -1,3 +1,5 @@
+using SimuladorEntregas;
+
 public sealed class Acumulador
 {
     public long Cantidad;
@@ -86,6 +88,9 @@ public static class Simulador
 
         return datos;
     }
+
+    public static Acumulador Secuencial(byte[] datos, int n) =>
+        SimuladorSecuencial.Ejecutar(datos, n);
 }
 
 public class Program
